@@ -3,7 +3,7 @@ Welcome to the OneTrainer wiki!
 * If you have found a bug or issue, please create an issue: https://github.com/Nerogar/OneTrainer/issues
 
 # The Wiki
-* Getting Started
+* [Getting Started](https://github.com/Calamdor/OneTrainer/wiki/Getting-Started)
 * Guides, Explanations and Lessons Learned 
 * The Program - The various tabs of OT
 * Dev Corner - Under the hood info about OT
