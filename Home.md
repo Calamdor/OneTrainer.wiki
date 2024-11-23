@@ -4,6 +4,6 @@ Welcome to the OneTrainer wiki!
 
 # The Wiki
 * [Getting Started](https://github.com/Calamdor/OneTrainer/wiki/Getting-Started)
-* Guides, Explanations and Lessons Learned 
+* [Guides, Explanations and Lessons Learned](https://github.com/Calamdor/OneTrainer/wiki/Guides,-Explanations-and-Lessons-Learned)
 * The Program - The various tabs of OT
 * Dev Corner - Under the hood info about OT
