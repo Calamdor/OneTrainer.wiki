@@ -2,6 +2,7 @@ Welcome to the OneTrainer wiki!
 * If you need assistance, the best place is the Discord: https://discord.gg/KwgcQd5scF
 * If you have found a bug or issue, please create an issue: https://github.com/Nerogar/OneTrainer/issues
 
+# The Wiki
 * Getting Started
 * Guides, Explanations and Lessons Learned 
 * The Program - The various tabs of OT
